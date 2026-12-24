@@ -73,15 +73,15 @@ Finance professional with twelve years in financial reporting, analysis and cont
 
 ## Credentials
 
-**Degrees** (click a badge to see the degree certificate on LinkedIn)
+**Degrees** (click a badge to see the degree certificate)
 
 <p>
-  <a href="https://www.linkedin.com/in/ruhunage-pramudhitha-dhishan-ranasinghe-91170aa0/details/education/"><img alt="MFin, Financial Mathematics, UC Irvine, 2023: degree certificate" src="https://img.shields.io/badge/MFin-UC_Irvine%2C_2023-F2A33A?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/ruhunage-pramudhitha-dhishan-ranasinghe-91170aa0/details/education/"><img alt="BBA, Accounting, University of Colombo, 2011: degree certificate" src="https://img.shields.io/badge/BBA-University_of_Colombo%2C_2011-6B7F9E?style=for-the-badge"></a>
+  <a href="https://drive.google.com/file/d/1nosGJ2ZWHPnRbRe-jh5QAVZ1OrzGt49u/view"><img alt="MFin, Financial Mathematics, UC Irvine, 2023: degree certificate" src="https://img.shields.io/badge/MFin-UC_Irvine%2C_2023-F2A33A?style=for-the-badge"></a>
+  <a href="https://drive.google.com/file/d/1-WMyLEeK3mvvynhE4ICYSBgZJ5MzaDeE/view"><img alt="BBA, Accounting, University of Colombo, 2011: degree certificate" src="https://img.shields.io/badge/BBA-University_of_Colombo%2C_2011-6B7F9E?style=for-the-badge"></a>
 </p>
 
-- **MFin, Financial Mathematics (STEM)**, University of California, Irvine · GPA 3.55 · 2023
-- **BBA, Accounting**, University of Colombo · 2011
+- [**MFin, Financial Mathematics (STEM)**](https://drive.google.com/file/d/1nosGJ2ZWHPnRbRe-jh5QAVZ1OrzGt49u/view), University of California, Irvine · GPA 3.55 · 2023
+- [**BBA, Accounting**](https://drive.google.com/file/d/1-WMyLEeK3mvvynhE4ICYSBgZJ5MzaDeE/view), University of Colombo · 2011
 - **MS Analytics**, Harrisburg University: starting January 2027
 
 **Professional qualifications** (click a badge to see the certificate)
