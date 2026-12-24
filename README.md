@@ -8,19 +8,21 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ruhunage-pramudhitha-dhishan-ranasinghe-91170aa0/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?logo=linkedin&logoColor=white"></a>
-  <img alt="Based in New York" src="https://img.shields.io/badge/based_in-New_York-0B1A33">
+  <img alt="Based in New York" src="https://img.shields.io/badge/based_in-New_York-475569">
   <img alt="MFin, Financial Mathematics, UC Irvine" src="https://img.shields.io/badge/MFin-Financial_Mathematics%2C_UC_Irvine-F2A33A">
   <img alt="MS Analytics, Harrisburg University, starting January 2027" src="https://img.shields.io/badge/MS_Analytics-Harrisburg_University%2C_starting_Jan_2027-3B82F6">
   <img alt="BBA, Accounting, University of Colombo" src="https://img.shields.io/badge/BBA-Accounting%2C_University_of_Colombo-6B7F9E">
   <img alt="CIMA: ACMA, CGMA" src="https://img.shields.io/badge/CIMA-ACMA%2C_CGMA-5EC4E8">
   <img alt="FRM Part I: registered for May 2027" src="https://img.shields.io/badge/FRM_Part_I-registered%2C_May_2027-A9BCD9">
   <img alt="CFI: FMVA, BIDA, CMSA" src="https://img.shields.io/badge/CFI-FMVA%2C_BIDA%2C_CMSA-2E7D5B">
-  <img alt="Founder, SentinelXQuant (research prototype)" src="https://img.shields.io/badge/Founder-SentinelXQuant_%28research_prototype%29-0B1A33">
+  <a href="#founder-sentinelxquant-non-commercial-research-prototype"><img alt="Founder, SentinelXQuant (non-commercial research prototype)" src="https://img.shields.io/badge/Founder-SentinelXQuant_%28research_prototype%29-7C3AED"></a>
+  <a href="#founder-sentinelxquant-non-commercial-research-prototype"><img alt="USPTO provisional patent application 64/018,263, filed March 2026" src="https://img.shields.io/badge/USPTO-provisional_patent_application_64%2F018%2C263-4338CA"></a>
   <img alt="Bloomberg: Market Concepts, Spreadsheet Analysis" src="https://img.shields.io/badge/Bloomberg-Market_Concepts_%C2%B7_Spreadsheet_Analysis-C2410C">
 </p>
 
 <p align="center">
   <a href="#featured-work">Featured work</a> ·
+  <a href="#founder-sentinelxquant-non-commercial-research-prototype">Founder</a> ·
   <a href="#toolkit">Toolkit</a> ·
   <a href="#credentials">Credentials</a> ·
   <a href="#now">Now</a>
@@ -38,11 +40,14 @@ Finance professional with twelve years in financial reporting, analysis and cont
 | **USD/JPY VaR and ES backtest** (in progress, inside market-risk-lab) | Historical simulation, EWMA and filtered historical simulation; Expected Shortfall; Kupiec test and the Basel traffic light, 2005 to today. | Python · PostgreSQL |
 | **portfolio-risk-pipeline** (in progress) | Data-quality checks, reconciliation of custodian breaks, VaR, ES and stress tests for a 12-holding portfolio, rebuilt with one command. | Python · PostgreSQL · SQL |
 
-## Founder: SentinelXQuant (research prototype)
+## Founder: SentinelXQuant (non-commercial research prototype)
 
-- **What it is:** an independent, non-commercial research prototype (2025–26). Simulation only: no live trading, no customers, no revenue.
-- **What's built:** a Python (FastAPI) and PostgreSQL system with a pre-trade risk check (position, leverage and drawdown limits; kill switch), built with AI coding assistants against automated tests.
-- **Code:** the repositories are private. I'm happy to walk through the design in an interview.
+**Audit-grade governance for AI trading agents:** provenance, strategy validation, rejection telemetry, risk gates, replay.
+
+- **What's built:** an end-to-end governed simulation platform — prompt → multi-agent research → consensus → human approval → risk engine → OMS → simulated fill → reconciliation — with cryptographic provenance and tamper-evident audit trails at every stage. Broker execution is architected and deliberately gated closed behind a fail-closed readiness design. In governance, what you refuse to ship early is part of the design.
+- **Patent:** U.S. provisional patent application No. 64/018,263, filed in March 2026 on the architecture.
+- **Stack:** Python (FastAPI) and PostgreSQL, built with AI coding assistants against automated tests.
+- **Status:** an independent research prototype. Simulation only: no live trading, no customers, no revenue. The code is private; I'm happy to walk through the design in an interview.
 
 ## Toolkit
 
