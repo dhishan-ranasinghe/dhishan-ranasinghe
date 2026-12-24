@@ -73,15 +73,25 @@ Finance professional with twelve years in financial reporting, analysis and cont
 
 ## Credentials
 
-**Degrees**
+**Degrees** (click a badge to see the degree certificate on LinkedIn)
 
-- **MFin, Financial Mathematics (STEM)**, University of California, Irvine · GPA 3.55
-- **BBA, Accounting**, University of Colombo
+<p>
+  <a href="https://www.linkedin.com/in/ruhunage-pramudhitha-dhishan-ranasinghe-91170aa0/details/education/"><img alt="MFin, Financial Mathematics, UC Irvine, 2023: degree certificate" src="https://img.shields.io/badge/MFin-UC_Irvine%2C_2023-F2A33A?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/ruhunage-pramudhitha-dhishan-ranasinghe-91170aa0/details/education/"><img alt="BBA, Accounting, University of Colombo, 2011: degree certificate" src="https://img.shields.io/badge/BBA-University_of_Colombo%2C_2011-6B7F9E?style=for-the-badge"></a>
+</p>
+
+- **MFin, Financial Mathematics (STEM)**, University of California, Irvine · GPA 3.55 · 2023
+- **BBA, Accounting**, University of Colombo · 2011
 - **MS Analytics**, Harrisburg University: starting January 2027
 
-**Professional qualifications**
+**Professional qualifications** (click a badge to see the certificate)
 
-- **CIMA:** ACMA, CGMA
+<p>
+  <a href="https://drive.google.com/file/d/1tjmvpft771MQJYndNLC24HhAZIOGe31y/view"><img alt="ACMA certificate, CIMA, 2021" src="https://img.shields.io/badge/ACMA-CIMA%2C_2021-5EC4E8?style=for-the-badge"></a>
+  <a href="https://drive.google.com/file/d/1ZyfN5jvoT69xcvqLqsE6DzuTciUexadv/view"><img alt="CGMA certificate, AICPA and CIMA, 2021" src="https://img.shields.io/badge/CGMA-AICPA_%26_CIMA%2C_2021-0E7490?style=for-the-badge"></a>
+</p>
+
+- **CIMA:** [ACMA](https://drive.google.com/file/d/1tjmvpft771MQJYndNLC24HhAZIOGe31y/view) and [CGMA](https://drive.google.com/file/d/1ZyfN5jvoT69xcvqLqsE6DzuTciUexadv/view), 2021
 - **FRM Part I (GARP):** registered for the May 2027 exam
 
 **Certificates** (click a badge or name to verify it)
