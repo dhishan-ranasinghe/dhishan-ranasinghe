@@ -71,10 +71,17 @@ Finance professional with twelve years in financial reporting, analysis and cont
 - **CIMA:** ACMA, CGMA
 - **FRM Part I (GARP):** registered for the May 2027 exam
 
-**Certificates**
+**Certificates** (click a badge or name to verify it)
 
-- **Corporate Finance Institute (CFI):** Financial Modeling & Valuation Analyst (FMVA), Business Intelligence & Data Analyst (BIDA), Capital Markets & Securities Analyst (CMSA), Financial Planning & Wealth Management (FPWMP)
-- **Bloomberg:** Bloomberg Market Concepts; Bloomberg Spreadsheet Analysis
+<p>
+  <a href="http://credentials.corporatefinanceinstitute.com/6735e4dc-218b-49b9-9832-a2bb95663f8d"><img src="badges/cfi-fmva.png" alt="FMVA, verified by CFI" height="48"></a>
+  <a href="http://credentials.corporatefinanceinstitute.com/ad4b80db-f8e7-4e27-9174-261797e4ce52"><img src="badges/cfi-bida.png" alt="BIDA, verified by CFI" height="48"></a>
+  <a href="http://credentials.corporatefinanceinstitute.com/f8a1ce4a-c5ba-4fe9-a9c9-5db32b30103f"><img src="badges/cfi-cmsa.png" alt="CMSA, verified by CFI" height="48"></a>
+  <a href="http://credentials.corporatefinanceinstitute.com/69703a38-740b-4c84-b01b-57656bf7ef23"><img src="badges/cfi-fpwmp.png" alt="FPWMP, verified by CFI" height="48"></a>
+</p>
+
+- **Corporate Finance Institute (CFI):** [Financial Modeling & Valuation Analyst (FMVA)](http://credentials.corporatefinanceinstitute.com/6735e4dc-218b-49b9-9832-a2bb95663f8d), [Business Intelligence & Data Analyst (BIDA)](http://credentials.corporatefinanceinstitute.com/ad4b80db-f8e7-4e27-9174-261797e4ce52), [Capital Markets & Securities Analyst (CMSA)](http://credentials.corporatefinanceinstitute.com/f8a1ce4a-c5ba-4fe9-a9c9-5db32b30103f), [Financial Planning & Wealth Management (FPWMP)](http://credentials.corporatefinanceinstitute.com/69703a38-740b-4c84-b01b-57656bf7ef23)
+- **Bloomberg:** [Bloomberg Market Concepts](https://portal.bloombergforeducation.com/certificates/r6GwXCNUTsptmBjqS4ByEKiM); [Bloomberg Spreadsheet Analysis](https://portal.bloombergforeducation.com/certificates/gXpQrJrueZ2myqYdP2xqMmsU)
 
 ## Now
 
