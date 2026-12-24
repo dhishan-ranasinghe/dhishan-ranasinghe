@@ -10,8 +10,11 @@
   <a href="https://www.linkedin.com/in/ruhunage-pramudhitha-dhishan-ranasinghe-91170aa0/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?logo=linkedin&logoColor=white"></a>
   <img alt="Based in New York" src="https://img.shields.io/badge/based_in-New_York-0B1A33">
   <img alt="MFin, Financial Mathematics, UC Irvine" src="https://img.shields.io/badge/MFin-Financial_Mathematics%2C_UC_Irvine-F2A33A">
+  <img alt="BBA, Accounting, University of Colombo" src="https://img.shields.io/badge/BBA-Accounting%2C_University_of_Colombo-6B7F9E">
   <img alt="CIMA: ACMA, CGMA" src="https://img.shields.io/badge/CIMA-ACMA%2C_CGMA-5EC4E8">
   <img alt="FRM Part I: registered for May 2027" src="https://img.shields.io/badge/FRM_Part_I-registered%2C_May_2027-A9BCD9">
+  <img alt="CFI: FMVA, BIDA, CMSA" src="https://img.shields.io/badge/CFI-FMVA%2C_BIDA%2C_CMSA-2E7D5B">
+  <img alt="Bloomberg Market Concepts" src="https://img.shields.io/badge/Bloomberg-Market_Concepts-000000">
 </p>
 
 <p align="center">
@@ -57,11 +60,21 @@ Finance professional with twelve years in financial reporting, analysis and cont
 
 ## Credentials
 
+**Degrees**
+
 - **MFin, Financial Mathematics (STEM)**, University of California, Irvine · GPA 3.55
+- **BBA, Accounting**, University of Colombo
+- **MS Analytics**, Harrisburg University: starting January 2027
+
+**Professional qualifications**
+
 - **CIMA:** ACMA, CGMA
 - **FRM Part I (GARP):** registered for the May 2027 exam
-- **MS Analytics**, Harrisburg University: starting January 2027
-- **BBA, Accounting**, University of Colombo
+
+**Certificates**
+
+- **Corporate Finance Institute (CFI):** Financial Modeling & Valuation Analyst (FMVA), Business Intelligence & Data Analyst (BIDA), Capital Markets & Securities Analyst (CMSA)
+- **Bloomberg Market Concepts (BMC)**
 
 ## Now
 
