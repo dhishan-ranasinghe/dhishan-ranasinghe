@@ -14,7 +14,7 @@
   <img alt="CIMA: ACMA, CGMA" src="https://img.shields.io/badge/CIMA-ACMA%2C_CGMA-5EC4E8">
   <img alt="FRM Part I: registered for May 2027" src="https://img.shields.io/badge/FRM_Part_I-registered%2C_May_2027-A9BCD9">
   <img alt="CFI: FMVA, BIDA, CMSA" src="https://img.shields.io/badge/CFI-FMVA%2C_BIDA%2C_CMSA-2E7D5B">
-  <img alt="Bloomberg Market Concepts" src="https://img.shields.io/badge/Bloomberg-Market_Concepts-000000">
+  <img alt="Bloomberg: Market Concepts, Spreadsheet Analysis" src="https://img.shields.io/badge/Bloomberg-Market_Concepts_%C2%B7_Spreadsheet_Analysis-000000">
 </p>
 
 <p align="center">
@@ -73,8 +73,8 @@ Finance professional with twelve years in financial reporting, analysis and cont
 
 **Certificates**
 
-- **Corporate Finance Institute (CFI):** Financial Modeling & Valuation Analyst (FMVA), Business Intelligence & Data Analyst (BIDA), Capital Markets & Securities Analyst (CMSA)
-- **Bloomberg Market Concepts (BMC)**
+- **Corporate Finance Institute (CFI):** Financial Modeling & Valuation Analyst (FMVA), Business Intelligence & Data Analyst (BIDA), Capital Markets & Securities Analyst (CMSA), Financial Planning & Wealth Management (FPWMP)
+- **Bloomberg:** Bloomberg Market Concepts; Bloomberg Spreadsheet Analysis
 
 ## Now
 
