@@ -15,7 +15,7 @@
   <img alt="CIMA: ACMA, CGMA" src="https://img.shields.io/badge/CIMA-ACMA%2C_CGMA-5EC4E8">
   <img alt="FRM Part I: registered for May 2027" src="https://img.shields.io/badge/FRM_Part_I-registered%2C_May_2027-A9BCD9">
   <img alt="CFI: FMVA, BIDA, CMSA" src="https://img.shields.io/badge/CFI-FMVA%2C_BIDA%2C_CMSA-2E7D5B">
-  <img alt="Building SentinelXQuant, an independent research prototype" src="https://img.shields.io/badge/building-SentinelXQuant_%28research_prototype%29-0B1A33">
+  <img alt="Founder, SentinelXQuant (research prototype)" src="https://img.shields.io/badge/Founder-SentinelXQuant_%28research_prototype%29-0B1A33">
   <img alt="Bloomberg: Market Concepts, Spreadsheet Analysis" src="https://img.shields.io/badge/Bloomberg-Market_Concepts_%C2%B7_Spreadsheet_Analysis-C2410C">
 </p>
 
@@ -38,9 +38,9 @@ Finance professional with twelve years in financial reporting, analysis and cont
 | **USD/JPY VaR and ES backtest** (in progress, inside market-risk-lab) | Historical simulation, EWMA and filtered historical simulation; Expected Shortfall; Kupiec test and the Basel traffic light, 2005 to today. | Python · PostgreSQL |
 | **portfolio-risk-pipeline** (in progress) | Data-quality checks, reconciliation of custodian breaks, VaR, ES and stress tests for a 12-holding portfolio, rebuilt with one command. | Python · PostgreSQL · SQL |
 
-## Independent research: SentinelXQuant
+## Founder: SentinelXQuant (research prototype)
 
-- **What it is:** a personal research prototype (2025–26). Simulation only: no live trading, no customers, no revenue.
+- **What it is:** an independent, non-commercial research prototype (2025–26). Simulation only: no live trading, no customers, no revenue.
 - **What's built:** a Python (FastAPI) and PostgreSQL system with a pre-trade risk check (position, leverage and drawdown limits; kill switch), built with AI coding assistants against automated tests.
 - **Code:** the repositories are private. I'm happy to walk through the design in an interview.
 
