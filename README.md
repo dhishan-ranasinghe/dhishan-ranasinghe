@@ -10,11 +10,12 @@
   <a href="https://www.linkedin.com/in/ruhunage-pramudhitha-dhishan-ranasinghe-91170aa0/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?logo=linkedin&logoColor=white"></a>
   <img alt="Based in New York" src="https://img.shields.io/badge/based_in-New_York-0B1A33">
   <img alt="MFin, Financial Mathematics, UC Irvine" src="https://img.shields.io/badge/MFin-Financial_Mathematics%2C_UC_Irvine-F2A33A">
+  <img alt="MS Analytics, Harrisburg University, starting January 2027" src="https://img.shields.io/badge/MS_Analytics-Harrisburg_University%2C_starting_Jan_2027-3B82F6">
   <img alt="BBA, Accounting, University of Colombo" src="https://img.shields.io/badge/BBA-Accounting%2C_University_of_Colombo-6B7F9E">
   <img alt="CIMA: ACMA, CGMA" src="https://img.shields.io/badge/CIMA-ACMA%2C_CGMA-5EC4E8">
   <img alt="FRM Part I: registered for May 2027" src="https://img.shields.io/badge/FRM_Part_I-registered%2C_May_2027-A9BCD9">
   <img alt="CFI: FMVA, BIDA, CMSA" src="https://img.shields.io/badge/CFI-FMVA%2C_BIDA%2C_CMSA-2E7D5B">
-  <img alt="Bloomberg: Market Concepts, Spreadsheet Analysis" src="https://img.shields.io/badge/Bloomberg-Market_Concepts_%C2%B7_Spreadsheet_Analysis-000000">
+  <img alt="Bloomberg: Market Concepts, Spreadsheet Analysis" src="https://img.shields.io/badge/Bloomberg-Market_Concepts_%C2%B7_Spreadsheet_Analysis-C2410C">
 </p>
 
 <p align="center">
@@ -51,7 +52,7 @@ Finance professional with twelve years in financial reporting, analysis and cont
   <img alt="Excel" src="https://img.shields.io/badge/Excel-217346">
   <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811">
   <img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97627">
-  <img alt="Bloomberg BQL" src="https://img.shields.io/badge/Bloomberg-BQL-000000">
+  <img alt="Bloomberg BQL" src="https://img.shields.io/badge/Bloomberg-BQL-C2410C">
 </p>
 
 - **Market risk:** VaR (historical, parametric, Monte Carlo) and Expected Shortfall; volatility models (EWMA, GARCH); backtesting (Kupiec test, Basel traffic light); stress testing; Basel 2.5 market-risk capital; FRTB at concept level
